@@ -1,0 +1,10 @@
+# Experiment 1: Basic R Operations - Data Import and Missing Value Handling
+setwd("C:/Users/YourName/Documents")
+data_csv <- read.csv("data.csv")
+library(readxl)
+data_excel <- read_excel("data.xlsx")
+data_text <- read.table("data.txt", header = TRUE, sep = "\t")
+head(data_csv); head(data_excel); head(data_text)
+is.na(data_csv)
+clean_data <- na.omit(data_csv)
+print(clean_data)
